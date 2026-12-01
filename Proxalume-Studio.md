@@ -1,12 +1,20 @@
 # Proxalume Studio
 
-A software intelligence workbench that turns codebases, compiled programs and
-forensic artifacts into navigable evidence. It includes source analysis across
-several languages, a 2D relationship explorer and a 3D Code City view.
-Analysis depth varies by language, architecture and file format.
+**Status:** product and development information. [Proxalume.com](https://proxalume.com/) is under development and may show a maintenance page.
 
-| Looking for | Link |
-| --- | --- |
-| Studio overview | [Proxalume on wildcatstudio.us](https://wildcatstudio.us/proxalume/) |
-| Documentation snapshot | [User guide](https://wildcatstudio.us/proxalume/documentation/) (also offered as an offline download) |
-| Availability and support | [Official site](https://proxalume.com/) |
+A software intelligence workbench that turns codebases, compiled programs and forensic artifacts into navigable evidence.
+
+## Highlights
+
+- Source analysis across several languages
+- A 2D relationship explorer and a 3D Code City view
+- Windows and Linux desktop package targets; no macOS desktop package is currently provided
+- A separate web platform is being developed around the desktop workbench
+
+Analysis depth varies by language, architecture, file format and available evidence. Package targets are not a download announcement: only officially published assets are available.
+
+## Links
+
+[Studio showcase](https://wildcatstudio.us/proxalume/) · [User guide and offline download](https://wildcatstudio.us/proxalume/documentation/)
+
+Related: [[Software Development]] · [[Project Status]]

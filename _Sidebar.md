@@ -1,13 +1,25 @@
-**[[Home]]**
+**[[WildCat Studio Wiki|Home]]**
 
-**Get in touch**
-- [[Contact and Support]]
-- [[Using Discussions]]
-- [[Visitor FAQ]]
-- [[Reporting Website and Security Problems]]
+**The studio**
+- [[History and Philosophy|Studio History and Philosophy]]
+- [[Software Development]]
+- [[Game Development]]
+- [[Creative Design and Printing]]
 
 **Projects**
+- [[Project Status]]
 - [[WebToApp Studio Pro]]
 - [[Proxalume Studio]]
 - [[Vanguard Front]]
-- [[Severed Ground]]
+- [[Vanguard Front: Severed Ground|Severed Ground]]
+- [[Downloads and Documentation]]
+
+**Community**
+- [[Community Participation]]
+- [[Supporting Independent Development]]
+- [[Visitor FAQ]]
+
+**Help and policies**
+- [[Contact and Support]]
+- [[Report a Problem|Reporting Website and Security Problems]]
+- [[Licensing and Permissions]]

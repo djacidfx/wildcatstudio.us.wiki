@@ -12,7 +12,7 @@ on GitHub require a free GitHub account to post.
 | Report a broken page or documentation error | [Website issue form](https://github.com/djacidfx/wildcatstudio.us/issues/new/choose) |
 | Report a website security vulnerability privately | [Private vulnerability report](https://github.com/djacidfx/wildcatstudio.us/security/advisories/new) |
 | Report a WebToApp Studio Pro bug or request a feature | [WebToApp issue tracker](https://github.com/djacidfx/webtoapp-releases/issues) |
-| Ask about Proxalume Studio | [Official Proxalume site](https://proxalume.com/) |
+| Ask about Proxalume Studio | [Proxalume.com](https://proxalume.com/), under development and possibly showing a maintenance page |
 | Get Vanguard Front support | [Official game support](https://vanguardfront.online/support) |
 
 ## Public and private
@@ -28,4 +28,6 @@ search engines may index them. Do not post:
 The private vulnerability form is for security problems only. The studio does
 not currently list a private channel for other subjects.
 
-No response time is promised. See also the [contact page](https://wildcatstudio.us/contact/).
+No response time is promised.
+
+See also: [[Community Participation]] · [[Visitor FAQ]] · [contact page](https://wildcatstudio.us/contact/)

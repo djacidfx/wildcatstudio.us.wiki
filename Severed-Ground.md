@@ -1,15 +1,21 @@
 # Vanguard Front: Severed Ground
 
-A planned standalone first-person action science-fiction RPG about survival,
-exploration and engineering on an isolated colony planet in the Vanguard Front
-universe. A browser game account is not intended to be needed.
+> **Pre-production.** No playable build, download, preorder, release date or separate game website. Features, artwork and the working title may change.
 
-**Status: pre-production.** There is no playable build or announced release
-date. Features, artwork and the working title may change. Artwork shown for
-the game is concept illustration, not gameplay.
+A planned standalone first-person action science-fiction RPG about survival, exploration and engineering on a colony planet cut off from the rest of civilization.
 
-- [Concept showcase](https://wildcatstudio.us/severed-ground/)
-- [Shared universe](https://wildcatstudio.us/universe/)
-- [Development journal](https://wildcatstudio.us/devlog/)
+## Design directions
 
-Share ideas in [Discussions: Ideas](https://github.com/djacidfx/wildcatstudio.us/discussions/categories/ideas).
+These are goals, not features of a playable build.
+
+- First-person exploration and action on one terrestrial world; no spaceflight gameplay
+- Survival and crafting with modular base construction
+- Mystery and environmental storytelling
+- A solo campaign first, with optional small-group cooperative play a later goal to be validated
+- A signature concept under exploration: infrastructure that affects alternate states of the same location
+
+Unity is the planned engine. Windows and Linux desktop are initial targets; platform availability is not confirmed. No Vanguard Front account is intended to be required. Artwork is concept illustration.
+
+[Concept showcase](https://wildcatstudio.us/severed-ground/) · [Shared universe](https://wildcatstudio.us/universe/) · [Share ideas](https://github.com/djacidfx/wildcatstudio.us/discussions/categories/ideas)
+
+Related: [[Game Development]] · [[Vanguard Front]]

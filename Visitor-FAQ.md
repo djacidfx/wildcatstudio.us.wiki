@@ -1,42 +1,53 @@
-# Visitor FAQ
+# Frequently Asked Questions
+
+These are questions the studio has written answers to.
+
+## The studio
 
 **What is WildCat Studio?**
-An independent studio working on software, games and creative projects since
-2011. Read [About](https://wildcatstudio.us/about/).
+My independent studio for software, games and creative work, established in 2011. See [[Studio History and Philosophy]].
 
-**How do I contact the studio?**
-Through [[Discussions|Using Discussions]] and the routes in
-[[Contact and Support]]. There is no contact form on the website.
+**Is it a team?**
+It is a one-person independent studio.
+
+**Are Software, Games and Creative separate companies?**
+No. They are portfolio directions within one studio.
+
+## Contact and community
+
+**How do I get in touch?**
+Through [[Discussions|Community Participation]] and the routes in [[Contact and Support]]. The website has no contact form.
 
 **Do I need a GitHub account?**
-You can read public discussions without one. You need one to post.
+Reading public discussions does not require one. Posting does.
 
 **Is there a private way to get in touch?**
-Only for website security reports, through the
-[private vulnerability form](https://github.com/djacidfx/wildcatstudio.us/security/advisories/new).
+Only for website security reports, through the [private vulnerability form](https://github.com/djacidfx/wildcatstudio.us/security/advisories/new).
 
-**Can I download the products from this website's repository?**
-No. The repository holds the public website and documentation. It does not
-contain private product source code or application binaries. Each project page
-links to its official destination.
+## Products and games
+
+**Can I download products from the website's repository?**
+No. It holds the public website and documentation. See [[Downloads and Documentation]].
 
 **When will Severed Ground be released?**
-No release date has been announced. It is in pre-production and there is no
-playable build.
+No release date has been announced. It is in pre-production with no playable build.
 
-**Is the game artwork taken from gameplay?**
-The cinematic studio, game and support images are promotional illustrations,
-not screenshots or gameplay captures.
+**Will I need a Vanguard Front account for Severed Ground?**
+No browser game account is intended to be required.
 
-**How can I support the studio?**
-Support is voluntary. See the [support page](https://wildcatstudio.us/support/). Contributions are
-not purchases or preorders and carry no release promise. Feedback and sharing
-the projects also help.
+**Why does Proxalume.com show a maintenance page?**
+The product site is under development.
 
-**May I reuse the artwork, writing or code?**
-See the [License](https://github.com/djacidfx/wildcatstudio.us/blob/main/LICENSE) and
-[Trademarks](https://github.com/djacidfx/wildcatstudio.us/blob/main/TRADEMARKS.md). To ask for permission, start with
-[[Contact and Support]].
+**Is the cinematic artwork taken from gameplay?**
+No. It is promotional illustration. Real product captures are kept separate.
+
+## Support and reuse
+
+**Do I have to contribute to use the website?**
+No. See [[Supporting Independent Development]].
+
+**May I reuse artwork, writing or code?**
+Start with [[Licensing and Permissions]].
 
 **How is my information handled?**
-See [Privacy](https://github.com/djacidfx/wildcatstudio.us/blob/main/PRIVACY.md).
+See the [Privacy information](https://github.com/djacidfx/wildcatstudio.us/blob/main/PRIVACY.md).

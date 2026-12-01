@@ -1,16 +1,20 @@
 # Vanguard Front
 
-A persistent, real-time multiplayer space strategy game played in a web
-browser. Develop a homeworld and economy, research technology, build fleets
-and work with other commanders in the Meridian Reach, a setting of 499 star
-systems.
+*Deployment Protocol. Command your own frontier.*
 
-| Looking for | Link |
-| --- | --- |
-| Studio showcase | [Vanguard Front](https://wildcatstudio.us/vanguard-front/) |
-| Rules and workflows | [Commander's field manual](https://wildcatstudio.us/vanguard-front/documentation/) |
-| Shared setting | [Universe](https://wildcatstudio.us/universe/) |
-| Play | [Official game](https://vanguardfront.online/) |
-| Support | [Official game support](https://vanguardfront.online/support) |
+A persistent, real-time multiplayer space strategy game played in a web browser with an online account.
 
-Current availability, balance and features are determined by the official game.
+## What you do
+
+- Develop a homeworld, its economy and energy supply
+- Choose research and shipyard priorities
+- Explore, transport, deploy and defend
+- Form alliances and coordinate with other commanders
+
+The official game determines current availability, balance and features, and sets its own rules, including for in-game services.
+
+## Links
+
+[Studio showcase](https://wildcatstudio.us/vanguard-front/) · [Field manual](https://wildcatstudio.us/vanguard-front/documentation/) · [Play](https://vanguardfront.online/) · [Game support](https://vanguardfront.online/support)
+
+Related: [[Game Development]] · [[Vanguard Front: Severed Ground|Severed Ground]]
