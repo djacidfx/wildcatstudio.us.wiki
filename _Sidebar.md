@@ -13,9 +13,12 @@
 - [[Vanguard Front]]
 - [[Vanguard Front: Severed Ground|Severed Ground]]
 - [[Downloads and Documentation]]
+- [Illustrated portfolio](https://github.com/djacidfx/wildcatstudio.us/blob/main/PROJECTS.md)
+- [Artwork gallery](https://github.com/djacidfx/wildcatstudio.us/blob/main/ARTWORK.md)
 
 **Community**
 - [[Community Participation]]
+- [Community guide](https://github.com/djacidfx/wildcatstudio.us/blob/main/COMMUNITY.md)
 - [[Supporting Independent Development]]
 - [[Visitor FAQ]]
 

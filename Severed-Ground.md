@@ -1,5 +1,9 @@
 # Vanguard Front: Severed Ground
 
+![Field engineer overlooking industrial ruins in a Severed Ground concept illustration](https://raw.githubusercontent.com/djacidfx/wildcatstudio.us/main/assets/community/colony-valley.webp)
+
+*Concept illustration for the planned setting.*
+
 > **Pre-production.** No playable build, download, preorder, release date or separate game website. Features, artwork and the working title may change.
 
 A planned standalone first-person action science-fiction RPG about survival, exploration and engineering on a colony planet cut off from the rest of civilization.

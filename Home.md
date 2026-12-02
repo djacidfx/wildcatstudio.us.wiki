@@ -1,5 +1,9 @@
 # WildCat Studio Wiki
 
+![Cinematic WildCat Studio artwork](https://raw.githubusercontent.com/djacidfx/wildcatstudio.us/main/assets/community/studio-hero.webp)
+
+[Community guide](https://github.com/djacidfx/wildcatstudio.us/blob/main/COMMUNITY.md) · [Project portfolio](https://github.com/djacidfx/wildcatstudio.us/blob/main/PROJECTS.md) · [Artwork gallery](https://github.com/djacidfx/wildcatstudio.us/blob/main/ARTWORK.md) · [Community FAQ](https://github.com/djacidfx/wildcatstudio.us/blob/main/FAQ.md)
+
 **Engineering. Innovation. Imagination.** Independent software, games and creative work since 2011.
 
 Hi, and welcome. This is the knowledge base for my studio: what I make, where each project stands, where to find downloads and documentation, and how to get in touch.

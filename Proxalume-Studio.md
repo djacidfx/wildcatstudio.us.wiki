@@ -1,5 +1,9 @@
 # Proxalume Studio
 
+![Proxalume Studio promotional card](https://raw.githubusercontent.com/djacidfx/wildcatstudio.us/main/assets/community/proxalume.jpg)
+
+*Promotional artwork for the project.*
+
 **Status:** product and development information. [Proxalume.com](https://proxalume.com/) is under development and may show a maintenance page.
 
 A software intelligence workbench that turns codebases, compiled programs and forensic artifacts into navigable evidence.

@@ -1,5 +1,9 @@
 # Vanguard Front
 
+![Vanguard Front promotional card](https://raw.githubusercontent.com/djacidfx/wildcatstudio.us/main/assets/community/vanguard-front.jpg)
+
+*Promotional artwork for the project.*
+
 *Deployment Protocol. Command your own frontier.*
 
 A persistent, real-time multiplayer space strategy game played in a web browser with an online account.
