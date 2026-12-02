@@ -16,18 +16,18 @@ No. They are portfolio directions within one studio.
 ## Contact and community
 
 **How do I get in touch?**
-Through [[Discussions|Community Participation]] and the routes in [[Contact and Support]]. The website has no contact form.
+Use the [Contact Center](https://wildcatstudio.us/contact/) for private inquiries or [[Discussions|Community Participation]] for public questions. See [[Contact and Support]] for the full directory.
 
 **Do I need a GitHub account?**
 Reading public discussions does not require one. Posting does.
 
 **Is there a private way to get in touch?**
-Only for website security reports, through the [private vulnerability form](https://github.com/djacidfx/wildcatstudio.us/security/advisories/new).
+Yes. Use the [Contact Center](https://wildcatstudio.us/contact/) for general private inquiries. For website security reports, use the [private vulnerability form](https://github.com/djacidfx/wildcatstudio.us/security/advisories/new).
 
 ## Products and games
 
 **Can I download products from the website's repository?**
-No. It holds the public website and documentation. See [[Downloads and Documentation]].
+No. The community repository holds public documentation and links to project resources. See [[Downloads and Documentation]].
 
 **When will Severed Ground be released?**
 No release date has been announced. It is in pre-production with no playable build.

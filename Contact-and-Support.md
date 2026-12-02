@@ -9,6 +9,7 @@ on GitHub require a free GitHub account to post.
 | Ask a general question or say hello | [Discussions: General](https://github.com/djacidfx/wildcatstudio.us/discussions/categories/general) |
 | Ask for help with something on the website or about the studio | [Discussions: Q&A](https://github.com/djacidfx/wildcatstudio.us/discussions/categories/q-a) |
 | Suggest an idea | [Discussions: Ideas](https://github.com/djacidfx/wildcatstudio.us/discussions/categories/ideas) |
+| Send a private inquiry | [Contact Center](https://wildcatstudio.us/contact/) |
 | Report a broken page or documentation error | [Website issue form](https://github.com/djacidfx/wildcatstudio.us/issues/new/choose) |
 | Report a website security vulnerability privately | [Private vulnerability report](https://github.com/djacidfx/wildcatstudio.us/security/advisories/new) |
 | Report a WebToApp Studio Pro bug or request a feature | [WebToApp issue tracker](https://github.com/djacidfx/webtoapp-releases/issues) |
@@ -25,8 +26,7 @@ search engines may index them. Do not post:
 - order, payment or account information
 - private files, or screenshots that show any of the above
 
-The private vulnerability form is for security problems only. The studio does
-not currently list a private channel for other subjects.
+Use the private vulnerability form for security reports and the Contact Center for other private inquiries.
 
 No response time is promised.
 
